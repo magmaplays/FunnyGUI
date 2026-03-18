@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FunnyGUI.vcxproj" Id="d5134481-df90-46d1-bbdb-a3860a005fc6" />
+</Solution>
